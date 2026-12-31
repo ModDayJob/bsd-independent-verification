@@ -1,0 +1,23 @@
+Schur trace lower bound: 1920
+auxiliary gain quadratic form: 1920
+change of model: 360
+discriminant scaling: 360
+energy pay: 1920
+fits-four spare half: 1920
+inverse change: 360
+negative controls: 42
+nilpotent binomial: 144
+nilpotent sharp control: 144
+nilpotent sums: 20
+odd nonzero twist: 3716
+radial identity: 7038
+radial uniform error: 3600
+relation scaling: 1920
+strict contradiction margin: 1920
+torsion annihilation: 135
+torsion independence: 25209
+twist discriminant: 3716
+twist seed exact point: 3716
+weighted CS 10S <= marker: 1920
+TOTAL: 62000
+PASS (finite arithmetic analogues only; neither universal hypotheses nor Lean kernel replay tested)
