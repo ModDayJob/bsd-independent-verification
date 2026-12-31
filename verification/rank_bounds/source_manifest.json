@@ -1,0 +1,470 @@
+[
+  {
+    "path": "lean/OAI/NumberTheory/BSD/Assembly.lean",
+    "git_blob": "490f47d8ddecd9065fb044d45874e34ec1689287",
+    "sha256": "187ab28e8ceddb3423c12a3f6f291502c39ed02e486257907101cd8150e6a8c8",
+    "lines": 16
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM.lean",
+    "git_blob": "352682ec631c9c5c1d89beb052c365dd58f7ad9b",
+    "sha256": "13383e390c0b3b263882a6a22c0d9e472a77eaff14cdf4dd767fd78c7fa70a56",
+    "lines": 28
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/C04/Join/Construction.lean",
+    "git_blob": "9757f15a0389a11c73639672eba034686ba095eb",
+    "sha256": "c64aee9024195b63266b8104eaf0b8850119dc21b144abc760c9b790660a4b45",
+    "lines": 23
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/C06/Stage.lean",
+    "git_blob": "49c4e50d7aa6a26a351e215d2832a134c3e7f992",
+    "sha256": "81fede9f678dd6a760a138d2a2b0cccca7de44e66bb976347add6716fd17a834",
+    "lines": 29
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/C07/D/Stage.lean",
+    "git_blob": "b6dbd43fd889c67f208fe9e6dfb3937745c4a725",
+    "sha256": "275a69642fc527ff4f3ce7595df5e08bdbbf542014ecb24f8b4f60fe89e8aa30",
+    "lines": 39
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/C09/Spine.lean",
+    "git_blob": "e908be56d743d2f89ee56a979a2b65d62f5abaf7",
+    "sha256": "df9617706df288b8a12ef0b9f0c3ccd87828185ca4975efd9169aea677eae1f9",
+    "lines": 25
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/C10/Spine.lean",
+    "git_blob": "e598ae3561132dda0201642f0eb5f0e391a52717",
+    "sha256": "96fd4af88453855447ef37e172c33a8afd5ad1a987ae12288e853ed90d56f3cf",
+    "lines": 29
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/C11/Stage.lean",
+    "git_blob": "03b444ab9743dfc06130b64828e79dfc0625084b",
+    "sha256": "2f64dc2d0639e5c73ff60b9e476b329faee3711bd36ea0c265fa11752a416662",
+    "lines": 36
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/C12/Stage.lean",
+    "git_blob": "e2829fb68bb952dd6458796935f6709cac086adb",
+    "sha256": "0814c8030f5dfccd5444ab537a2fdc9dce9b0ac7fba587101dc5e58a3c308d41",
+    "lines": 76
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/C13/Translation.lean",
+    "git_blob": "738be53f93c88ffaad6bbeb750c358b4a82365dd",
+    "sha256": "b02584b4ab02b9d9f99fe58ab1892854fccbfb896960e23f5f6d4acbf6697088",
+    "lines": 113
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/C15/Endpoint/Axis.lean",
+    "git_blob": "81533fae09d87745e6048b3c01c8f212b0ce45bd",
+    "sha256": "83735905042f508491fbc5a1b35e01aff9605f3d77a58296e71dde0e21be5690",
+    "lines": 279
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/C15/Endpoint/Combine.lean",
+    "git_blob": "d0a496dcffc6dd25c47922520c86add3188f4bdb",
+    "sha256": "286a6c538487605c053ee6b47cc3a70650b0a66fe3cd1522c211f54c22cdd903",
+    "lines": 242
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/C15/Endpoint/Descent.lean",
+    "git_blob": "8532608988e859edb06c7508eb0ac9564d1dc570",
+    "sha256": "600564a97cbea56bb0ebae680936d2bc0396ca74357809fc7ad2b32219b8dedb",
+    "lines": 249
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/C15/Endpoint/Desk.lean",
+    "git_blob": "5b0446845fd4fa90cac11ea333bfc11de2802cc4",
+    "sha256": "8fbf47e0b22dcc14f63b458c0610e414ef2f501dbcceec8db63519cf5a751a1f",
+    "lines": 72
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/C15/Endpoint/Geometry.lean",
+    "git_blob": "b019bc4df49d46ab3777074c309a2f2a29162537",
+    "sha256": "1b0ccbff094c8ed83a18a190755a411d58a2b45e19cb9253504db9757bc50f5c",
+    "lines": 208
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/C15/Endpoint/Independence.lean",
+    "git_blob": "c7f8e9b14a3ed61ddee4c7ff02c57aae0c55271c",
+    "sha256": "39dfe18c912de95886dd558fca4d3550fa69d43996b82a7b064ef5177c601f90",
+    "lines": 20
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/C15/Endpoint/Patch.lean",
+    "git_blob": "519818dce995efe2a38df72d206d097c51cc3c50",
+    "sha256": "7b024940c3e2113c5f6722e3ae83ad6129f826ea2850085a2ea23819255344ec",
+    "lines": 38
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/C15/Endpoint/Rectangle.lean",
+    "git_blob": "bc2b27913abb016ef2fd1b1f77ee98e457d356dd",
+    "sha256": "43a0f63ef19631d5f9b3ebec47cb1fc3164da68d44c45e4259b8b8a2eb68294d",
+    "lines": 40
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/C15/Endpoint/Splitting.lean",
+    "git_blob": "ad86bd694e9f4e0a45962fc219c949cc359e3d23",
+    "sha256": "d90300d807f095d348faaf6c18ba9c437d467918ff528267d27c20616fa562f7",
+    "lines": 255
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/C15/Propagation.lean",
+    "git_blob": "57955032f2194eaea9b67ab46c394f3ff2fe267a",
+    "sha256": "cb745d8171569efb887dc1aad0edbe2d3718e667dfeec6149acc380ae64cb104",
+    "lines": 14
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/C15/Stage.lean",
+    "git_blob": "fc1414d2ae7cadd9f2b90c4b21c5fbc8d8a7f0a5",
+    "sha256": "e26eab1ffc61d9c030e19afa40c0421bef8243a6eed2a198e08ec2a063d94c10",
+    "lines": 27
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/C15/StageProof.lean",
+    "git_blob": "0894cefc424823899d220fb9adf1b2353158f256",
+    "sha256": "0aba62b2b20d68eaff35e322e0ac68b671ccbe095310f1ae046201cfe4351f3a",
+    "lines": 56
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/C15/Support.lean",
+    "git_blob": "7c7887455e6cd14afdbc65852b2e612ad968f72b",
+    "sha256": "785f21cb68d9bd1c0cfa55de561ac02f69aa2d4bbb14e1782449657e915ef927",
+    "lines": 30
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/EC/Defs.lean",
+    "git_blob": "69b6810615b5e96f4535dea362fe8ed3d872b032",
+    "sha256": "a6bf105d76aed607174658a152044b961a38dc59c52bbd0be4371fa1c622a3d1",
+    "lines": 225
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/EC/Jet/Endpoint.lean",
+    "git_blob": "ff056a39ddd35983b74971a4879498b763ef52e6",
+    "sha256": "c63d403ca5ee92ec3ebdf0de437b025bb1f66c7a73f7fc2b505d967f8b5bdf5f",
+    "lines": 142
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/HasOrder.lean",
+    "git_blob": "71ef57b40169ae835794936bb62f79cf232510b5",
+    "sha256": "e83888c8196765583953bdf0f84d48fe9f52bac63c4763655a523fd61efabcbc",
+    "lines": 27
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/Hub/Spine.lean",
+    "git_blob": "2ef931b0e0797d6613ff210333a9ab34d43e966b",
+    "sha256": "6335d23837890c49aff97f3d329442e9fb36308cbb0a375f941967ef577102bb",
+    "lines": 170
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/Join/Part01.lean",
+    "git_blob": "686a1e70ad3f4ca6afc98cb6b887a59d8c2ba06c",
+    "sha256": "07f8b04f925afa2914548c0b1dc4758c2f9dcb2fd0f90dd64fbdf82be4a904e7",
+    "lines": 226
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/Join/Part02.lean",
+    "git_blob": "8e53accd0763212a8b10002088566d1c99f0a01c",
+    "sha256": "46893bdee1a8d0dc0cfe63a7540375cbe551ea445c6e819245a870c956e55bd3",
+    "lines": 243
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/Join/Part03.lean",
+    "git_blob": "0e554fa7494428ca74175b7b45cdf4bd93923fa4",
+    "sha256": "8950bc96b54e148d73e5f28b7a616975fc22935f95a78f515e3c1184818823e9",
+    "lines": 220
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/Join/Part04.lean",
+    "git_blob": "efdd89d3cba2c75b2a8ab24c114d99ae3e241a4f",
+    "sha256": "c57eb8b5611c00b003aa08f2b7bafa93eff6d9c68852fe221f1bb8482b5e2831",
+    "lines": 263
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/Join/Part05.lean",
+    "git_blob": "7bdc923f7a3fc8c3f9942db4aaf75f4dcb90e0c5",
+    "sha256": "a89441770b05496a610e0019a0c35043e9aed91ecb14681a2deae1ccb4766da1",
+    "lines": 280
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/Join/Part06.lean",
+    "git_blob": "93551450e24df252eca4a72a86b07dea634d1414",
+    "sha256": "f3013e0caf97a0bf75759d54f16ffe27a1298b610800ecebf4c9c1733c12c724",
+    "lines": 284
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/Join/Part07.lean",
+    "git_blob": "5423422403fdc26ce17489536579a7208853b5a0",
+    "sha256": "77ca01763ef92b313570d671f08e1494b3353a7cdceaffa205d2e5f685ff0e76",
+    "lines": 242
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/Join/Part08.lean",
+    "git_blob": "6d9807f034a6e184491a089b35ee6e3ec60fb1a9",
+    "sha256": "6d32da05b7c55d547a7ce53885d1f0e84b2d1ae880b3887784fd1c5c1a787736",
+    "lines": 248
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/Join/Part09.lean",
+    "git_blob": "efe3406e58374606f5904a2129d4a43dd6029a0e",
+    "sha256": "d46120a2bb694e5190ed4dab42b18ca0f60f6761513c83fc513036593ad13f70",
+    "lines": 269
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/Join/Part10.lean",
+    "git_blob": "de66c113037fd35359f956edd6b86cf9be9d4255",
+    "sha256": "ffed958489bc1a27a5b5c5b5d524248f195f9515b3810cc63decee1729330332",
+    "lines": 255
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/Join/Part11.lean",
+    "git_blob": "2fc35e40226f0cca2cadc5a97e32e15c60103b07",
+    "sha256": "1445425ab836892719f1e0436ddce3332ac923bc672983d99e957f77c3b3c0e6",
+    "lines": 239
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/Join/Part12.lean",
+    "git_blob": "d1bc0229da8d85999b7cfef3401cf6d95dc4a7ae",
+    "sha256": "1572fbef34e7c186a64489a1184a361875c540fa4bb5f368728ce1761f85c14a",
+    "lines": 306
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/Join/Part13.lean",
+    "git_blob": "c7969ebeee83f444e918379779b28f75f0ee7e8c",
+    "sha256": "512d8c84104f600337d6d93b983c81d20869353488f970789bef241d1d8b838c",
+    "lines": 310
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/Join/Part14.lean",
+    "git_blob": "507659bf050853bf648479e0217a8ce6b87a22f2",
+    "sha256": "37e22e9507840db0bf731779740a4acb66012c58f7c4ffe15dad1d49ef8d43c8",
+    "lines": 298
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/Join/Part15.lean",
+    "git_blob": "b127704853cd0d578a7715b34cb73630173b15e8",
+    "sha256": "dfc4bdb8ed0ee1595875cc7a17f57c380487c0ca7b4b876500b862fdc181e0c3",
+    "lines": 329
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/Join/Part16.lean",
+    "git_blob": "0120afbf46c5470a26a0747d384cd6009737a133",
+    "sha256": "02d9560e17af55c3e6a8083d4de512b73a283fd3f5d2f6be17cb9b06dcec99fc",
+    "lines": 237
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/Join/Part17.lean",
+    "git_blob": "6700c2e0029320df7164d9d2c8fcbb23895960ac",
+    "sha256": "06fe23e6cd5fc1053e59e218da583efb80b065bebd0bee2180915af693e50147",
+    "lines": 276
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/Join/Part18.lean",
+    "git_blob": "c0d59eeac7113fb3220ba65f035c296b13826264",
+    "sha256": "f26ba6a398a2fe2e3181d30ce3c32895b680a51470279dfefb26d55d267b96dc",
+    "lines": 267
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/Join/Part19.lean",
+    "git_blob": "911c434903a9ab305a6afd3c1e2028d17462568d",
+    "sha256": "bdd6a6dce77785893b56c4b8a7634ebd13551fd3091de0fe11b4f0246860020a",
+    "lines": 288
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/Join/Part20.lean",
+    "git_blob": "770d69c00dc8685547f32bc1d989367aee57e1c3",
+    "sha256": "4b14221a140509f3dfafb2cec2596a22a0b00090e4852f0e128a6c071b01dce2",
+    "lines": 310
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/Join/Part21.lean",
+    "git_blob": "0fb750b33f9db8337d1d7334635db7bd18d05903",
+    "sha256": "9af8443192438b4cd54e0992206a1756449bd96981a3a398f11707bbd0ceffca",
+    "lines": 309
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/Join/Part22.lean",
+    "git_blob": "280fd4b5495efb70558b2baaa2413f396b07e7c1",
+    "sha256": "d11ca100b5e67f414b44c5454fbc95f388ab7b0886e2f1ea58709632bd63ae29",
+    "lines": 310
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/Join/Part23.lean",
+    "git_blob": "18797dd8e9b366b196003513821a098129b2ac6b",
+    "sha256": "39c0cc4c37578a35688d5d35714f95381aac4fda2565cfa46ae3200272d1f8f1",
+    "lines": 327
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/Join/Part24.lean",
+    "git_blob": "0f23ebad591a9bf44ddf6997c939de6bdf200b12",
+    "sha256": "5196cb5cbde30edd3ed0b6f1341faa27e108db2e7ad716a9cfc63e00992c4aa8",
+    "lines": 187
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/Mix/TransferAPI.lean",
+    "git_blob": "21a2866494e1135449c5155bf58e5154cced375b",
+    "sha256": "71ca7ca3129a98e99bf871919f6970e9e5dfe08a33e6429599a3f2cdf8370308",
+    "lines": 50
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/Mix/Variation.lean",
+    "git_blob": "296ea4baa2159704651ae0d7913f17f8e1294128",
+    "sha256": "a270bd1a6f8eb031b6bd60d450384a60a8895bc6393eeb60dd7142b2486547c4",
+    "lines": 77
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/RADCOM/ShortBridge.lean",
+    "git_blob": "e9de6372626fba79782f2bbc78c30592cb946425",
+    "sha256": "30863c28d53091149b5c409a186e307eef1527bbe350a724475f98a6e5ca3dd0",
+    "lines": 64
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/Statement.lean",
+    "git_blob": "65f1e89407d3d3c9dd3264d5abd02aafbad492ca",
+    "sha256": "4fc28a16f2d9831f468c664fa910cb2d8cbd6858ac5f10efe04d1f3a88bf3427",
+    "lines": 31
+  },
+  {
+    "path": "lean/OAI/NumberTheory/BSD/WeakBSD.lean",
+    "git_blob": "b721dd449544af9721b6bc31a0a862203723887d",
+    "sha256": "5811142e01e75762654579e9268875bf8c4f06e97064222ae2f2393696d1c52b",
+    "lines": 108
+  },
+  {
+    "path": "lean/OAI/NumberTheory/EllipticRank.lean",
+    "git_blob": "78812a53afe928907e40f9fd86ff81b0dc809b93",
+    "sha256": "3d7bbb8414d29948381947adcc1b5b4f4134092f1c8c6bd355092fc75ef24e09",
+    "lines": 13
+  },
+  {
+    "path": "lean/OAI/NumberTheory/EllipticRank/Desk/Premium.lean",
+    "git_blob": "b1cabae852ef3b8f36eac016221bab24a78985e1",
+    "sha256": "279311ebd05ad635ca1734394af42d532f47fe1b61bc4238c6e7c0ea1cc276ea",
+    "lines": 13
+  },
+  {
+    "path": "lean/OAI/NumberTheory/EllipticRank/Down/Activate.lean",
+    "git_blob": "39ccc72434db9232f0829d60171711729c5fb1a8",
+    "sha256": "13ee6341a7620a857cedc9bf8eaa147396f1028fb452f5954cc6d3329a2a6c9c",
+    "lines": 18
+  },
+  {
+    "path": "lean/OAI/NumberTheory/EllipticRank/Down/Finish.lean",
+    "git_blob": "e2780239b3c460630bb6de5770c195a1abdf9c14",
+    "sha256": "f8d7245d0208b43a5bff04ebc2ec8c112a1a6987aecefa94956575d4ac8586c0",
+    "lines": 29
+  },
+  {
+    "path": "lean/OAI/NumberTheory/EllipticRank/Down/Test.lean",
+    "git_blob": "7e935285e051f0a5a41fdc60d7680e221c4e06c7",
+    "sha256": "9e127fb91b40b425457d0b15c4b421ae4ab8d4c53bdf7b692d634501106a7228",
+    "lines": 45
+  },
+  {
+    "path": "lean/OAI/NumberTheory/EllipticRank/Main.lean",
+    "git_blob": "704aed786c367aaa185ba9b2f87cff5516e2aea7",
+    "sha256": "1436259f1491e8806f4b16d56f936a531365153743d04830e96352af14498964",
+    "lines": 25
+  },
+  {
+    "path": "lean/OAI/NumberTheory/EllipticRank/Production.lean",
+    "git_blob": "2b8decd4800990c311fb0d355d64eb7bd8454b34",
+    "sha256": "38b5df6313c0a8caf09218ba37e1b30cd0298269d2abc27cb076f42d20141a89",
+    "lines": 46
+  },
+  {
+    "path": "lean/OAI/NumberTheory/EllipticRank/Statement.lean",
+    "git_blob": "7b904a5149a56ca3db1f3e84f9241452acd09f68",
+    "sha256": "83dd246201b517431cc5ccf7befb0819096b7b8d3c2b6086232919d7beaf93c5",
+    "lines": 48
+  },
+  {
+    "path": "lean/OAI/NumberTheory/EllipticRank/UpperOfArithmetic.lean",
+    "git_blob": "83a8efe2e41373f610c7998f333bc0d462c1b555",
+    "sha256": "071988f1993cbe68c00ed5d9b3d31c6a7c8b9d60ee90f4765ebe80d7bdaa7436",
+    "lines": 21
+  },
+  {
+    "path": "lean/OAI/NumberTheory/RankCircuits/Analytic/HW.lean",
+    "git_blob": "c0b7409622b88e590ed4a65e24291831bce14065",
+    "sha256": "64ea9dbadd7fb95c65f37c46e3df2aebe5376da8aade97de1c4f0541f611eff5",
+    "lines": 51
+  },
+  {
+    "path": "lean/OAI/NumberTheory/RankCircuits/Analytic/HW/Continue.lean",
+    "git_blob": "7092ccba921bbf62ac714d10ae776f79496d773a",
+    "sha256": "9b1fde52fbeaae5e6aaa073e9c8c99831bbc7a115091ac37937339f5579534ba",
+    "lines": 146
+  },
+  {
+    "path": "lean/OAI/NumberTheory/RankCircuits/Analytic/HW/Model.lean",
+    "git_blob": "d447f51e2ecb18faacc898e5d4f9da4b54cf3f5a",
+    "sha256": "fa0ab3c96d371ae18747439a8ebee4c14587542dc67e369acd1e276b86a73c0f",
+    "lines": 102
+  },
+  {
+    "path": "lean/OAI/NumberTheory/RankCircuits/Analytic/HW/Radial.lean",
+    "git_blob": "1ec0b4b8ca56250180c4c294d67d9f668f92ba9d",
+    "sha256": "d6c35659ad2791f8ccd44f919b604b3d60438653fee011e9a03b651e54e7a88d",
+    "lines": 167
+  },
+  {
+    "path": "lean/OAI/NumberTheory/RankCircuits/Analytic/HW/Scalar.lean",
+    "git_blob": "675d07d5d341ce6f2c6846c0fd7f1a054e7e4051",
+    "sha256": "2e0aafe9ede8caaed4d2935d249491ddd4d4665033d4e19c2815a489238f86cc",
+    "lines": 158
+  },
+  {
+    "path": "lean/OAI/NumberTheory/RankCircuits/Arithmetic.lean",
+    "git_blob": "417bbe23818831ad9e52094b6589a9ac953ddcf4",
+    "sha256": "6e81db40697e48f38efd801a7daa2caa2c330063f82c5c39ee3a0b11d67856a2",
+    "lines": 78
+  },
+  {
+    "path": "lean/OAI/NumberTheory/RankCircuits/Assembly/Coupon.lean",
+    "git_blob": "d29718c7d69895392be0e44cb307bd70a0ac07ab",
+    "sha256": "1eece3f667d67fae4a56d771550b7cdfcf867e7032e94ba3ff5f40dcb457570a",
+    "lines": 70
+  },
+  {
+    "path": "lean/OAI/NumberTheory/RankCircuits/Assembly/Sink.lean",
+    "git_blob": "4f09e40c925c252b782554a38bd02b5b501dc12c",
+    "sha256": "704b122f1f4d27d5a586de4cf1f43219135e5519d32bd1dad485d1eede1d6f33",
+    "lines": 45
+  },
+  {
+    "path": "lean/OAI/NumberTheory/RankCircuits/EC/Existence.lean",
+    "git_blob": "3cb6e24d29bc1eeb69a32125d95a879a1838f16c",
+    "sha256": "a735e267b3989ecc3b8bb6db8c2c61b980ed595a0f65ad943bc2b2947d1901d3",
+    "lines": 115
+  },
+  {
+    "path": "lean/OAI/NumberTheory/RankCircuits/LT/Coda.lean",
+    "git_blob": "c02961b620dc7a761c95f170d3ef79868d97150d",
+    "sha256": "e041566dbde926ad02c769336fc18c85df0c7008019732de65463e75947024bf",
+    "lines": 13
+  },
+  {
+    "path": "lean/OAI/NumberTheory/RankCircuits/LT/Might.lean",
+    "git_blob": "4eb0cc9120428dcbdfe818582b160cd69817438f",
+    "sha256": "06bf489fcbfa5856768dd534d8af9afd2620e87fa0951e4fa3d8beeab57ad4e1",
+    "lines": 39
+  },
+  {
+    "path": "lean/OAI/NumberTheory/RankCircuits/Window/End/Large.lean",
+    "git_blob": "adf4345a2058b37165960b48cdd1c42e2eeac190",
+    "sha256": "9f9df8355ab3dde36c1958bbb25347048e016e79effddd299f77672193453c95",
+    "lines": 113
+  },
+  {
+    "path": "lean/OAI/NumberTheory/RankCircuits/XL/CommonFinal.lean",
+    "git_blob": "06e3deb184cd7db5d08f729e140367a0a179762c",
+    "sha256": "eeca80fa5e41af9a5d2bb22256bf7f6d4b2d5a1cdafa182ea08256fd1ba72c09",
+    "lines": 22
+  }
+]
